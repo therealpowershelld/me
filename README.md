@@ -1,5 +1,5 @@
-# Interests Hub
+# TheRealPowerShelld/me
 
-Static site for GitHub Pages. Open `index.html` locally, or the published Pages URL after it is enabled.
+Pokémon GO cheat sheet. Static HTML for GitHub Pages.
 
-Interests: Grok Build, Grok Bot, Pokémon GO.
+Live: https://therealpowershelld.github.io/me/

@@ -1,28 +1,21 @@
 (() => {
   const root = (document.body.dataset.root || ".").replace(/\/$/, "");
-  const page = document.body.dataset.page || "";
   const header = document.querySelector(".site-header");
 
   const url = (path) => `${root}/${path.replace(/^\//, "")}`;
 
   if (header) {
-    const links = [
-      { id: "home", href: url("index.html"), label: "Home" },
-      { id: "grok-build", href: url("grok-build/index.html"), label: "Grok Build" },
-      { id: "grok-bot", href: url("grok-bot/index.html"), label: "Grok Bot" },
-      { id: "pokemon-go", href: url("pokemon-go/index.html"), label: "Pokémon GO" }
-    ];
+    const ball =
+      `<svg class="brand-ball" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">` +
+      `<circle cx="12" cy="12" r="10.5" fill="#ffffff" stroke="#161616" stroke-width="1.6"/>` +
+      `<path d="M1.5 12a10.5 10.5 0 0 1 21 0Z" fill="#e33535" stroke="#161616" stroke-width="1.6"/>` +
+      `<line x1="1.5" y1="12" x2="22.5" y2="12" stroke="#161616" stroke-width="1.6"/>` +
+      `<circle cx="12" cy="12" r="3.4" fill="#ffffff" stroke="#161616" stroke-width="1.6"/>` +
+      `<circle cx="12" cy="12" r="1.15" fill="#161616"/>` +
+      `</svg>`;
 
     header.innerHTML =
-      `<a class="brand" href="${url("index.html")}">TheRealPowerShelld/me</a>` +
-      `<nav class="menu" aria-label="Main">` +
-      links
-        .map(
-          (item) =>
-            `<a href="${item.href}"${item.id === page ? ' aria-current="page"' : ""}>${item.label}</a>`
-        )
-        .join("") +
-      `</nav>`;
+      `<a class="brand" href="${url("index.html")}">${ball}TheRealPowerShelld/me</a>`;
   }
 
   // Click-to-copy on search-string / code bands
