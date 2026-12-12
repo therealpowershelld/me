@@ -3,236 +3,205 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pokémon GO · Interests Hub</title>
+  <title>Pokémon GO · Interests</title>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body data-root=".." data-page="pokemon-go">
-  <header class="site"><div class="wrap nav"></div></header>
-  <main class="wrap">
-    <p class="hero-kicker">Field guide</p>
-    <h1>Pokémon GO cheat sheet</h1>
-    <p class="lede">Hidden systems, throw techniques, and a daily / weekly / monthly loop. Numbers below were checked against current game behavior as of December 2026. Event bonuses still override some of these on paper.</p>
+  <div class="sheet">
+    <header class="site-header"></header>
+    <main>
+      <p class="eyebrow">Field Guide</p>
+      <h1>Pokémon GO Cheat Sheet</h1>
+      <p class="lede">Verified mechanics, throw tricks, and daily / weekly / monthly cycles.</p>
 
-    <nav class="toc" aria-label="On this page">
-      <strong>On this page</strong>
-      <ol>
-        <li><a href="#mechanics">Hidden mechanics</a></li>
-        <li><a href="#throws">Throws and incense</a></li>
-        <li><a href="#buddy">Buddy, friends, and postcards</a></li>
-        <li><a href="#storage">Storage, trades, gyms, and battles</a></li>
-        <li><a href="#daily">Daily checklist</a></li>
-        <li><a href="#weekly">Weekly rhythm</a></li>
-        <li><a href="#monthly">Monthly and seasonal cycle</a></li>
+      <nav class="jump-nav" aria-label="Sections">
+        <a href="#mechanics">Mechanics</a>
+        <a href="#throws">Throws &amp; Incense</a>
+        <a href="#buddy">Buddy &amp; Friends</a>
+        <a href="#storage">Storage &amp; Trades</a>
+        <a href="#daily">Daily</a>
+        <a href="#weekly">Weekly</a>
+        <a href="#monthly">Monthly</a>
+      </nav>
+
+      <h2 id="mechanics">1. Passive Multipliers &amp; Type Matching</h2>
+
+      <h3>Mega &amp; Primal Passive Farming</h3>
+      <p>An active Mega or Primal grants bonus Catch Candy, XP, and Candy XL chance on Pokémon sharing a boosted type. Progress is tracked per individual Pokémon across four tiers: <strong>Base, High, Max, and Super Max</strong> (search filters <code>mega1</code>–<code>mega4</code>).</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Tier</th><th>Same-Type Candy</th><th>Candy XL Chance</th><th>Catch XP</th><th>Free Cooldown</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Base (1)</td><td>+1</td><td>—</td><td>—</td><td>7 days</td></tr>
+            <tr><td>High (2)</td><td>+1</td><td>+10%</td><td>+50</td><td>5 days</td></tr>
+            <tr><td>Max (3)</td><td>+2</td><td>+25%</td><td>+100</td><td>3 days</td></tr>
+            <tr><td>Super Max (4)</td><td>+3</td><td>+30%</td><td>+200</td><td>24 hours</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <ul class="list">
+        <li><strong>Primal Kyogre:</strong> Water, Electric, Bug</li>
+        <li><strong>Primal Groudon:</strong> Fire, Grass, Ground</li>
+        <li><strong>Mega Rayquaza:</strong> Dragon, Flying, Psychic</li>
+      </ul>
+
+      <div class="band">
+        <strong>Raid Boss Override:</strong> Any active Mega or Primal grants its regular <strong>Catch Candy</strong> bonus on any Raid Boss regardless of type. However, the <strong>Candy XL</strong> boost still requires a matching type.
+      </div>
+
+      <h3>Type Catch Medals</h3>
+      <p>Type medals (Schoolkid, Fairy Tale Girl, etc.) multiply catch rate per type. Dual-type Pokémon use the <strong>average</strong> of both medals.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Medal</th><th>Catches</th><th>Catch Multiplier</th></tr></thead>
+          <tbody>
+            <tr><td>Bronze</td><td>10</td><td>1.1×</td></tr>
+            <tr><td>Silver</td><td>50</td><td>1.2×</td></tr>
+            <tr><td>Gold</td><td>200</td><td>1.3×</td></tr>
+            <tr><td>Platinum</td><td>2,500</td><td>1.4×</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Throw XP &amp; Candy XL</h3>
+      <ul class="list">
+        <li><strong>Nice:</strong> 20 XP · <strong>Great:</strong> 100 XP · <strong>Excellent:</strong> 1,000 XP</li>
+        <li><strong>Curveball:</strong> +20 XP (plus ~1.7× catch multiplier) · <strong>First Throw:</strong> +50 XP</li>
+      </ul>
+      <div class="band">
+        <strong>Note:</strong> Excellent throws raise catch odds and XP, but do <strong>not</strong> increase Candy XL odds. Catch XL depends on Pokémon level, Trainer level 31+, and a type-matched Mega.
+      </div>
+
+      <h2 id="throws">2. Throws &amp; Incense</h2>
+
+      <h3>Fast Catch Trick</h3>
+      <ol class="list">
+        <li>Hold and drag the Berry drawer (bottom left) slightly toward center without releasing.</li>
+        <li>Throw the Poké Ball with your other hand.</li>
+        <li>Once the ball hits, release the Berry drawer and tap the top-left <strong>Run</strong> icon to skip the ~12-second animation.</li>
       </ol>
-    </nav>
+      <p>Same catch odds, much faster. Avoid using on shinies, legendaries, or Galarian birds.</p>
 
-    <h2 id="mechanics">Part 1 — Hidden mechanics</h2>
+      <h3>Circle Lock (Raids &amp; Shadow Pokémon)</h3>
+      <ol class="list">
+        <li>Hold the Poké Ball until the ring shrinks to Excellent size, then lift your finger without throwing.</li>
+        <li>Wait for the attack animation, then throw a curveball near the end so it lands right as the locked circle returns.</li>
+      </ol>
 
-    <h3>Mega and Primal catch farming</h3>
-    <p>Having a Mega-Evolved or Primal Pokémon active grants extra Candy (and later Candy XL) when you catch Pokémon that share a boosted type. The bonus is tied to that individual Pokémon’s Mega / Primal level, not the species as a whole.</p>
-    <p class="corrected">The game names those levels <strong>Base, High, Max, and Super Max</strong>. Search filters still use numbers: 1 = Base, 2 = High, 3 = Max, 4 = Super Max. The old “Level 1–3” shorthand is Base / High / Max.</p>
-    <table>
-      <thead>
-        <tr><th>Level</th><th>Same-type Candy</th><th>Candy XL chance</th><th>Catch XP</th><th>Free rest</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>Base</td><td>+1</td><td>none</td><td>—</td><td>7 days</td></tr>
-        <tr><td>High</td><td>+1</td><td>+10%</td><td>+50</td><td>5 days</td></tr>
-        <tr><td>Max</td><td>+2</td><td>+25%</td><td>+100</td><td>3 days</td></tr>
-        <tr><td>Super Max</td><td>+3</td><td>+30%</td><td>+200</td><td>24 hours</td></tr>
-      </tbody>
-    </table>
-    <p>Most Megas boost their own two types. Three Pokémon boost <strong>three</strong> types, which is why they are the best general-purpose farmers:</p>
-    <ul class="clean">
-      <li><strong>Primal Kyogre</strong> — Water, Electric, Bug (Rain weather types)</li>
-      <li><strong>Primal Groudon</strong> — Fire, Grass, Ground (Sunny weather types)</li>
-      <li><strong>Mega Rayquaza</strong> — Dragon, Flying, Psychic (Windy weather types)</li>
-    </ul>
-    <p>Bonuses from two Megas do not stack. Use the one whose types match what you are catching.</p>
+      <h3>Incense Speed Thresholds</h3>
+      <ul class="list">
+        <li><strong>Regular Incense:</strong> ~1 spawn every 5 min stationary; ~1 per <strong>minute</strong> when moving at least 200 m/min in a fairly straight line.</li>
+        <li><strong>Daily Adventure Incense (15 min):</strong> Requires movement; spawns ~1 every <strong>30 seconds</strong> while walking. Best shot at Galarian Articuno, Zapdos, and Moltres.</li>
+      </ul>
 
-    <h3>Raid boss type override</h3>
-    <p>Any active Mega or Primal grants the extra <strong>regular Candy</strong> (and catch XP at High+) when you catch a raid boss, even if the types do not match.</p>
-    <p class="note">The Candy XL bonus still requires a type match (or one of the three Primal / Mega Rayquaza weather types). A mismatched Mega will give extra Candy from a raid catch, not extra XL chance.</p>
+      <h2 id="buddy">3. Buddy, Friends &amp; Postcards</h2>
 
-    <h3>Type medal catch bonus</h3>
-    <p>Each type medal silently multiplies catch rate for that type. Platinum is 2,500 catches of that type. For dual-type Pokémon the game <strong>averages</strong> the two medal multipliers.</p>
-    <p class="note">This is not a 4× catch bonus. The “+4” you see in some write-ups is a label for Platinum. The real multipliers are:</p>
-    <table>
-      <thead><tr><th>Medal</th><th>Catches</th><th>Catch multiplier</th></tr></thead>
-      <tbody>
-        <tr><td>None</td><td>—</td><td>1.0×</td></tr>
-        <tr><td>Bronze</td><td>10</td><td>1.1×</td></tr>
-        <tr><td>Silver</td><td>50</td><td>1.2×</td></tr>
-        <tr><td>Gold</td><td>200</td><td>1.3×</td></tr>
-        <tr><td>Platinum</td><td>2,500</td><td>1.4×</td></tr>
-      </tbody>
-    </table>
-    <p>Example: Platinum Water (1.4) and Bronze Ground (1.1) on a Water/Ground Pokémon averages to 1.25×.</p>
-    <p>Type medal names worth knowing: Schoolkid (Normal), Fairy Tale Girl (Fairy), Kindler (Fire), Swimmer (Water), and the rest of the 18 types follow the same 10 / 50 / 200 / 2,500 ladder.</p>
+      <h3>Free Buddy Excitement (No Poffin)</h3>
+      <p>Buddies have a hidden <strong>32 Emotion Point (EP)</strong> meter (decays ~1 EP per 25 min of no interaction). Reaching 32 EP triggers <strong>Excited</strong>: half Candy walking distance and double daily heart caps (excluding Bonus hearts).</p>
 
-    <h3>Nice, Great, and Excellent throws</h3>
-    <p>Smaller target rings improve catch odds. Curveballs multiply on top of that. XP from the throw itself:</p>
-    <ul class="clean">
-      <li>Nice — 20 XP</li>
-      <li>Great — 100 XP</li>
-      <li>Excellent — 1,000 XP</li>
-      <li>Curveball — +20 XP</li>
-      <li>First throw catch — +50 XP</li>
-    </ul>
-    <p class="note">Excellent throws do <strong>not</strong> themselves roll extra Candy XL. XL from catching is driven mainly by the Pokémon’s level (and Trainer level 31+), plus Mega XL chance on matching types. Chase Excellent throws for catch rate and XP, not for XL.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Activity</th><th>EP</th><th>Cooldown</th></tr></thead>
+          <tbody>
+            <tr><td>Walk 2 km</td><td>4</td><td>None</td></tr>
+            <tr><td>Complete a Route</td><td>3</td><td>None</td></tr>
+            <tr><td>Feed, pet, snapshot, battle, new PokéStop</td><td>2</td><td>30 min each</td></tr>
+            <tr><td>Open buddy present / souvenir (Great Buddy+)</td><td>4</td><td>None</td></tr>
+          </tbody>
+        </table>
+      </div>
 
-    <h2 id="throws">Throws, animations, and incense</h2>
+      <h3>Buddy Catch Assist</h3>
+      <p>At <strong>Great Buddy</strong> (70 hearts), your buddy has roughly a <strong>20% chance</strong> to headbutt deflected Poké Balls back onto the target.</p>
 
-    <h3>Fast Catch (skip the shake)</h3>
-    <p>This does not raise catch rate. It skips the ~12-second shake and summary so you can catch far more during events.</p>
-    <ol class="clean">
-      <li>Hold the Berry drawer (bottom left) and slide it slightly toward the center. Do not let go.</li>
-      <li>Throw the Poké Ball with your other hand.</li>
-      <li>When the ball hits, release the Berry icon so the item tray opens, then tap the top-left Run button.</li>
-    </ol>
-    <p>You can do the same with the Ball drawer instead of Berries. Check Recents to confirm the catch. Do not Fast Catch shinies, legendaries, or Galarian birds — you want to see those land.</p>
+      <h3>Friends &amp; XP Stacking</h3>
+      <div class="code-band" data-copy><code>interactable</code></div>
+      <p>Shows friends whose friendship has not increased today. Stack multiple friends at <strong>1 day left</strong>, pop a Lucky Egg, and open gifts back-to-back:</p>
+      <ul class="list">
+        <li><strong>Ultra Friend:</strong> 50,000 XP (100,000 with Lucky Egg)</li>
+        <li><strong>Best Friend:</strong> 100,000 XP (200,000 with Lucky Egg)</li>
+      </ul>
 
-    <h3>Circle lock (raids and Shadow Pokémon)</h3>
-    <ol class="clean">
-      <li>Hold the Poké Ball until the ring shrinks to Excellent size.</li>
-      <li>Lift your finger <strong>without throwing</strong>. The ring stays locked at that size.</li>
-      <li>Wait for the attack or dodge animation to finish, then throw a curveball so the ball arrives in the quiet window after the animation.</li>
-    </ol>
-    <p>That is the reliable version. Timing the throw at the end of an attack so the locked circle reappears as the animation ends is the raid-specific extra step. It is not a guaranteed catch; it is a way to stop wasting balls on animation knock-offs.</p>
+      <h3>Postcard Pinning (Scatterbug / Vivillon)</h3>
+      <p>Pin friend postcards from each region to earn Scatterbug encounters (18 regional patterns; 25 Candy → Spewpa, 100 → Vivillon): <strong>3 pins</strong> for the 1st encounter, <strong>9</strong> for the 2nd, and <strong>15</strong> for every encounter after. Tap Pin a second time to unpin immediately and keep progress without filling your Postcard Book (limit 3 of your own postcards per day).</p>
 
-    <h3>Incense speed</h3>
-    <p>Regular Incense and Daily Adventure Incense are not the same clock.</p>
-    <ul class="clean">
-      <li><strong>Regular Incense</strong> — about one spawn every 5 minutes while standing still. Walking at least 200 meters per minute (a fast walk / light jog in a fairly straight line) shortens that to about one spawn per minute. Older “every 30 seconds” claims mixed this up with Daily Adventure Incense or with a past seasonal bonus.</li>
-      <li><strong>Daily Adventure Incense</strong> (15 minutes) — needs movement. While you keep moving, expect a spawn about every 30 seconds. Standing still starves it. Use it on a straight-line walk if you are hunting rare spawns and the Galarian Articuno / Zapdos / Moltres encounters that can appear from it.</li>
-    </ul>
-    <p>Only one of Incense, Daily Adventure Incense, Mystery Box, or Coin Bag can run at a time.</p>
+      <h2 id="storage">4. Storage, Trades, Gyms &amp; Battles</h2>
 
-    <h2 id="buddy">Buddy, friends, and postcards</h2>
+      <h3>Saved Search Strings</h3>
+      <p>Run a search, then long-press it in Recents to favorite and rename.</p>
 
-    <h3>Excited buddy without a Poffin</h3>
-    <p>Every buddy has a hidden Emotion Point (EP) meter. <strong>32 EP</strong> is Excited. Mood decays if you stop interacting (about 1 EP every 25 minutes of neglect).</p>
-    <table>
-      <thead><tr><th>Action</th><th>EP</th><th>Cooldown</th></tr></thead>
-      <tbody>
-        <tr><td>Walk 2 km</td><td>4</td><td>none</td></tr>
-        <tr><td>Finish a Route</td><td>3</td><td>none</td></tr>
-        <tr><td>Feed a berry, play / pet, snapshot, battle, new PokéStop</td><td>2</td><td>30 minutes each</td></tr>
-        <tr><td>Open a present / souvenir or visit a buddy-found spot (Great Buddy+)</td><td>higher</td><td>none on those bonus actions</td></tr>
-      </tbody>
-    </table>
-    <p>Excited halves Candy walking distance and doubles hearts per action plus the daily heart caps (Bonus hearts are the exception — they do not double). Total hearts in a day land around the mid-20s, not a hard “24 vs 12” for every category.</p>
-    <p>A Poffin still dumps you straight into Excited for six hours. The EP route is the free version and needs a few cycles of the 30-minute actions plus walking.</p>
+      <p>Safe mass-transfer (add <code>!lucky</code>, <code>!favorite</code>, or <code>!#</code> if you want extra protection):</p>
+      <div class="code-band" data-copy><code>0*,1*,2*&amp;!shiny&amp;!shadow&amp;!mythical&amp;!legendary&amp;!xxl&amp;!xxs&amp;!costume</code></div>
 
-    <h3>Buddy Catch Assist</h3>
-    <p>At <strong>Great Buddy</strong> (70 hearts), if a wild Pokémon knocks your ball away, the buddy has about a <strong>20% chance</strong> to headbutt it back onto the same target. It is a second chance, not a guaranteed hit.</p>
+      <p>Low-attack Great / Ultra League PvP IV spreads:</p>
+      <div class="code-band" data-copy><code>0attack&amp;3-4defense&amp;3-4hp</code></div>
 
-    <h3>Friends: search string and XP stacking</h3>
-    <p>In the Friends list, search:</p>
-    <div class="code">interactable</div>
-    <p>That filter shows friends whose friendship has not advanced today (no blue interaction ring yet).</p>
-    <p>Friendship XP, doubled with a Lucky Egg:</p>
-    <table>
-      <thead><tr><th>Level</th><th>XP</th><th>With Lucky Egg</th></tr></thead>
-      <tbody>
-        <tr><td>Good</td><td>3,000</td><td>6,000</td></tr>
-        <tr><td>Great</td><td>10,000</td><td>20,000</td></tr>
-        <tr><td>Ultra</td><td>50,000</td><td>100,000</td></tr>
-        <tr><td>Best</td><td>100,000</td><td>200,000</td></tr>
-      </tbody>
-    </table>
-    <p>When the card says you are 1 day away from Ultra or Best, pop a Lucky Egg, then open gifts (or otherwise interact) with several friends who are also 1 day away. One interaction per friend per day is enough. 100,000–200,000 XP is the Best Friend payday with an egg — Ultra is half of that.</p>
+      <p>Megas grinding toward Max (Base &amp; High):</p>
+      <div class="code-band" data-copy><code>mega1-2</code></div>
 
-    <h3>Postcard pinning for Scatterbug</h3>
-    <p>Pinning postcards from a region feeds that region’s Vivillon sub-medal. Scatterbug encounters, then Spewpa (25 Candy) and Vivillon (100 Candy), unlock 18 regional patterns.</p>
-    <ul class="clean">
-      <li>First encounter: 3 pins from that region</li>
-      <li>Second: 9 more</li>
-      <li>Third and every later rank: 15 more</li>
-    </ul>
-    <p>You can pin a postcard, then immediately unpin it so the Postcard Book does not fill. You still keep the medal progress. You may pin up to three of <strong>your own</strong> postcards per day; friend gifts are the real volume.</p>
+      <h3>Guaranteed Lucky Trades &amp; Distance Candy</h3>
+      <p>Lucky Pokémon have a <strong>12/12/12 IV floor</strong> and <strong>half Stardust</strong> power-up cost. Trading a Pokémon caught in <strong>2020 or earlier</strong> triggers a guaranteed Lucky Trade up to a lifetime limit of <strong>45</strong> per account (the counter increases for both players, including the receiver).</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Catch Distance</th><th>Candy</th><th>Candy XL (Lvl 31+)</th></tr></thead>
+          <tbody>
+            <tr><td>&lt; 10 km</td><td>1</td><td>10% chance</td></tr>
+            <tr><td>10–99 km</td><td>2</td><td>25% chance</td></tr>
+            <tr><td>100+ km</td><td>3</td><td>1 guaranteed</td></tr>
+          </tbody>
+        </table>
+      </div>
 
-    <h2 id="storage">Storage, trades, gyms, and battles</h2>
+      <h3>Gym Berry Stardust Sink</h3>
+      <p>Feed spare Nanab/Razz berries to friendly gym defenders (up to 10 berries per Pokémon, across 10 Pokémon, every 30 min): <strong>30 Stardust</strong>, <strong>10 Gym Badge XP</strong>, and ~<strong>1 in 85 (~1.2%)</strong> chance for a species Candy.</p>
 
-    <h3>Saved search strings</h3>
-    <p>In Pokémon storage, run a search, then long-press it in Recents to favorite and rename it.</p>
-    <p>Safe-ish mass transfer (still glance at the list — add <code>!lucky</code>, <code>!favorite</code>, or <code>!#</code> if you also want to protect Lucky, favorited, or tagged Pokémon):</p>
-    <div class="code">0*,1*,2*&amp;!shiny&amp;!shadow&amp;!mythical&amp;!legendary&amp;!xxl&amp;!xxs&amp;!costume</div>
-    <p>Low-attack PvP bulk (Great / Ultra League style spreads). IV tokens: 0 = 0, 3 = 11–14, 4 = 15:</p>
-    <div class="code">0attack&amp;3-4defense&amp;3-4hp</div>
-    <p>Megas still grinding toward Max (levels Base and High):</p>
-    <div class="code">mega1-2</div>
-    <p>Add <code>!mega3</code> if you also want to hide Max. Super Max is <code>mega4</code>.</p>
+      <h3>Daily Team Leader Battle</h3>
+      <p>Battle Blanche, Candela, or Spark once daily from the Battle menu for a free reward roll (Stardust, Sinnoh Stone, Rare Candy, Fast TM, or Charged TM). Losing quickly with 10 CP Pokémon still grants the daily roll.</p>
 
-    <h3>Lucky trades and distance Candy</h3>
-    <p>Lucky Pokémon have a 12/12/12 IV floor and half Stardust to power up.</p>
-    <p class="corrected">The guaranteed-old-Pokémon Lucky window moves. As of the end of 2025 it is Pokémon obtained in <strong>2020 or earlier</strong>, with a lifetime cap of <strong>45</strong> guaranteed Lucky trades per account. Earlier eras used 2016–2019 and a cap of 35. Random luckies and Lucky Friend trades are separate and do not use that same initiate-by-sending-an-old-mon rule the same way.</p>
-    <p>The counter goes up for <strong>both</strong> traders when a guaranteed-old trade fires, including the person who only received the old Pokémon. After you hit the cap you cannot start those trades, but you can still receive one if the other trainer is under the cap — and that still increments your counter.</p>
-    <p>Candy from the distance between the two catch locations (Trainer level 31+ for XL):</p>
-    <table>
-      <thead><tr><th>Distance</th><th>Candy</th><th>Candy XL</th></tr></thead>
-      <tbody>
-        <tr><td>Under 10 km</td><td>1</td><td>10% chance of 1</td></tr>
-        <tr><td>10–99 km</td><td>2</td><td>25% chance of 1</td></tr>
-        <tr><td>100 km or more</td><td>3</td><td>guaranteed 1 XL</td></tr>
-      </tbody>
-    </table>
+      <h3>Shadow Frustration Removal</h3>
+      <p>Shadow Pokémon deal <strong>+20% Attack</strong> (and take +20% damage), making high-IV Shadows top raid attackers. Overwrite <strong>Frustration</strong> with a regular Charged TM during quarterly <strong>Team GO Rocket Takeover</strong> events (filter with <code>shadow&amp;3*,4*</code>).</p>
 
-    <h3>Gym berries as a Stardust sink</h3>
-    <p>Feed spare Nanab / Razz (or other berries) to defenders in friendly gyms instead of trashing them.</p>
-    <ul class="clean">
-      <li>30 Stardust per berry</li>
-      <li>10 Gym Badge XP per berry (not 50 Trainer XP)</li>
-      <li>About a 1.2% chance of 1 Candy of that species (~1 in 85)</li>
-      <li>Cap: 10 berries per defender, 10 defenders, per 30 minutes</li>
-    </ul>
-    <p>Remote feeding from home is allowed if you have a defender in that gym, at reduced motivation restore.</p>
+      <h2 id="daily">5. Daily Checklist (5–10 Min)</h2>
+      <ul class="checklist" data-daily>
+        <li><label><input type="checkbox" data-id="streaks"><span><strong>3 Core Streaks:</strong> Catch 1 Pokémon, spin 1 PokéStop/Gym, claim 1 Field Research stamp.</span></label></li>
+        <li><label><input type="checkbox" data-id="mega"><span><strong>1 Free Mega Evolution:</strong> Search <code>mega1-2</code> and evolve one off cooldown.</span></label></li>
+        <li><label><input type="checkbox" data-id="pass"><span><strong>Raid Pass &amp; Shop Box:</strong> Claim the free Shop box and spin a Gym for your orange pass (hold 1 at a time; use yesterday’s first for 2 free raids in one day).</span></label></li>
+        <li><label><input type="checkbox" data-id="incense"><span><strong>Daily Adventure Incense (15 min):</strong> Walk in a straight line for rare spawns &amp; Galarian birds.</span></label></li>
+        <li><label><input type="checkbox" data-id="buddy"><span><strong>Quick Buddy Hearts:</strong> Feed 3 berries, pet, 1 snapshot (Smeargle chance), start &amp; forfeit 3 Team Leader battles.</span></label></li>
+        <li><label><input type="checkbox" data-id="friends"><span><strong>Friends (<code>interactable</code>):</strong> Open/send gifts and pin/unpin postcards for Scatterbug.</span></label></li>
+        <li><label><input type="checkbox" data-id="coins"><span><strong>50 Free PokéCoins:</strong> Defend a turnover Gym for 8 h 20 min total (1 coin / 10 min, paid on knockout).</span></label></li>
+        <li><label><input type="checkbox" data-id="berries"><span><strong>Dump Extra Berries:</strong> Feed friendly Gyms for Stardust and bonus species Candy.</span></label></li>
+        <li><label><input type="checkbox" data-id="route"><span><strong>Optional Route:</strong> Complete short Routes for up to 3 Zygarde Cells/day (rewarded on completion; first run per Route per day).</span></label></li>
+      </ul>
 
-    <h3>Free daily Team Leader battle</h3>
-    <p>Battle Blanche, Candela, or Spark once per day from the Battle menu. You get the daily reward even if you forfeit with a 10 CP team after the fight starts.</p>
-    <p>The reward is a random roll from a pool: Stardust, Sinnoh Stone, Rare Candy, Fast TM, or Charged TM — not a guaranteed Sinnoh Stone or Rare Candy every time. Winning still helps the Ace Trainer medal; forfeiting is fine when you only want the item roll and buddy battle hearts.</p>
+      <h2 id="weekly">6. Weekly Rhythm</h2>
+      <ul class="list">
+        <li><strong>Mon 9:00 AM — Adventure Sync:</strong> Open app before 9:00 AM to sync; pop a Star Piece at 8:55 AM if you hit 25 km (3,000 dust), 50 km (10,000), or 100 km (20,000) for +50% Stardust.</li>
+        <li><strong>Monday — Max Monday:</strong> Featured Dynamax Power Spot bosses (historically 6:00–7:00 PM; newer seasons also run all-day hourly rotations).</li>
+        <li><strong>Tue 6:00–7:00 PM — Spotlight Hour:</strong> One featured spawn + rotating 2× bonus. Save rare/legendary transfers for <strong>2× Transfer Candy</strong>.</li>
+        <li><strong>Wed 6:00–7:00 PM — Raid Hour:</strong> Tier 5 Legendary fills Gyms for easy lobbies.</li>
+        <li><strong>Weekends (and select Mon–Tue) — PokéStop Showcases:</strong> Drop your largest <code>xxl</code> featured Pokémon for Stardust, XP, and top-3 item bundles (up to 3 showcases at once).</li>
+        <li><strong>Day 7 Streak:</strong> Align 7-day Catch, Spin, and Research Breakthrough with a Star Piece / Lucky Egg.</li>
+      </ul>
 
-    <h3>Shadow Frustration</h3>
-    <p>Shadows have roughly <strong>+20% Attack</strong> and <strong>−20% Defense</strong> versus the same non-Shadow. That is why high-IV Shadows are raid attackers.</p>
-    <p>They hatch with Frustration, which is a poor charged move. A normal Charged TM cannot overwrite it except during Team GO Rocket Takeover (about once a quarter). Elite TMs also cannot teach or remove Frustration. Stock Charged TMs and wait for Takeover, then TM your best Shadows (<code>shadow&amp;3*,4*</code>).</p>
-
-    <h2 id="daily">Part 2 — Daily checklist</h2>
-    <p>Five to ten minutes of active play plus whatever walking you already do.</p>
-    <ul class="check">
-      <li><strong>Keep the three streaks.</strong> Catch 1 Pokémon (the first catch of the day is the guaranteed easier “white circle” spawn if you are at a spawn point). Spin 1 PokéStop or Gym. Claim 1 Field Research stamp. Day 7 of each streak is the big XP / Stardust / item payday.</li>
-      <li><strong>Free Mega / Primal.</strong> Search <code>mega1-2</code> and Mega Evolve one whose rest timer is done. That is how you push Base → High → Max. Afterward, swap to a Mega whose types match what you will actually catch.</li>
-      <li><strong>Free Raid Pass and shop box.</strong> Spin a Gym for the orange pass. You can only <strong>hold one</strong>. If you skipped yesterday, use that leftover pass, then spin again for today’s — that is two free in-person raids in one day, not two passes sitting in the bag. Grab the free daily item box in the Shop.</li>
-      <li><strong>Daily Adventure Incense (15 min).</strong> Walk in a fairly straight line. Hunt rare spawns and Galarian birds. Do not Fast Catch a bird.</li>
-      <li><strong>Quick buddy hearts.</strong> Feed 3 berries (first feeding heart), pet, take 1 snapshot (daily Smeargle photobomb chance), start 3 Team Leader battles and forfeit — the battle hearts still count. That is the “six hearts in about a minute” route. Extra feeding hearts need more berries.</li>
-      <li><strong>Friends.</strong> Search <code>interactable</code>. Open gifts up to the daily cap, send gifts, pin postcards, unpin if the book is full.</li>
-      <li><strong>50 PokéCoins.</strong> Coins pay when a defender is knocked out: 1 coin per 10 minutes, cap 50 per local day = 8 hours 20 minutes of total defending time that day. High-turnover gyms get you paid; all-week defenders delay the payout.</li>
-      <li><strong>Dump extra berries</strong> on friendly gym defenders for Stardust and rare Candy.</li>
-      <li><strong>Optional Route.</strong> Complete at least one Route. You can collect up to 3 Zygarde Cells per day after you own the Zygarde Cube. Cells come from finishing Routes, not from hunting sparkles on the path. A Route only pays cells the first time you finish it that day, and not every Route pays.</li>
-    </ul>
-
-    <h2 id="weekly">Weekly rhythm</h2>
-    <ul class="clean">
-      <li><strong>Monday, 9:00 a.m. local — Adventure Sync.</strong> Rewards for last week’s walking. Typical current Stardust: 3,000 at 25 km, 10,000 at 50 km, 20,000 at 100 km, plus balls and a random extra bundle (Rare Candy, Silver Pinaps, or an egg if you have a slot). Open the app before 9:00 so distance syncs. If you hit 25 km or 50 km+, pop a Star Piece a few minutes before 9:00. Star Piece is +50% Stardust on the claim.</li>
-      <li><strong>Monday evening — Max Monday.</strong> Featured Dynamax Power Spot bosses. For a long time this was 6:00–7:00 p.m. local. Later seasons have run it as a full Monday with bosses rotating each hour. Check the in-game today view that week; the 6–7 p.m. habit still works when the event is the one-hour version.</li>
-      <li><strong>Tuesday, 6:00–7:00 p.m. — Spotlight Hour.</strong> One species floods the map plus a rotating 2× bonus (Catch Stardust, Catch XP, Catch Candy, Evolution XP, Transfer Candy, and similar). Save rare and legendary transfers for 2× Transfer Candy hours. Fast Catch if the bonus is catch-based.</li>
-      <li><strong>Wednesday, 6:00–7:00 p.m. — Raid Hour.</strong> Featured five-star / legendary raids fill gyms for an hour. Easy live lobbies.</li>
-      <li><strong>Weekend — PokéStop Showcases.</strong> Enter your heaviest / largest (XXL) of the featured species. Some seasons also run Monday–Tuesday showcases. Everyone who enters gets Stardust and XP; top three get item bundles (Lures, incubators, Star Pieces, and similar). You can enter a limited number of showcases at once (commonly 3).</li>
-      <li><strong>7th streak day.</strong> Line up catch, spin, and Research Breakthrough on the same day. Star Piece and Lucky Egg before you claim the breakthrough and the 7-day catch / spin.</li>
-    </ul>
-
-    <h2 id="monthly">Monthly and seasonal cycle</h2>
-    <ul class="clean">
-      <li><strong>Community Day (usually one Saturday, 2:00–5:00 p.m. local).</strong> Mega Evolve a matching High / Max / Super Max at 2:00. Run 3-hour Incense. Fast Catch commons; hand-catch shinies. Exclusive moves usually lock in if you evolve during the event window, with a longer evolve-until-evening window on many Community Days (often until 9:00 p.m., and December recap weekends often until Sunday 9:00 p.m.). Confirm the evolve cutoff in the event text that month.</li>
-      <li><strong>Community Day Classic, Raid Day, Hatch Day.</strong> Raid Days commonly add extra free raid passes from gym spins (often five extras). You still hold only one orange pass at a time — raid, spin, repeat. Shiny odds on Raid Days are often 1 in 10 for the featured boss.</li>
-      <li><strong>About every quarter — Team GO Rocket Takeover.</strong> Use stockpiled Charged TMs to remove Frustration. Save Super Rocket Radars if Giovanni’s featured Shadow is actually good.</li>
-      <li><strong>New season (March, June, September, December).</strong> Claim GO Battle League end-of-season rewards with a Star Piece on. Even modest ranks can pay a large Stardust bundle. Recheck wild spawns, egg pools, and seasonal trade / XL bonuses. The old “guaranteed XL on every trade” is a seasonal bonus when it is running, not a default rule.</li>
-    </ul>
-
-    <div class="panel">
-      <p><strong>How to use this.</strong> Do the daily list on autopilot. Stack Spotlight, Raid Hour, and Adventure Sync on the weekly clock. Keep one Mega grinding toward Max, and keep a type-matched Mega ready for Community Day. Everything else is optional depth.</p>
-    </div>
-  </main>
-  <footer class="site"><div class="wrap"><a href="../index.html">Back to homepage</a> · Pokémon GO is a fan interest page, not an official product.</div></footer>
+      <h2 id="monthly">7. Monthly &amp; Seasonal Cycle</h2>
+      <ul class="list">
+        <li><strong>Community Day (2:00–5:00 PM):</strong> Run a matching High/Max/Super Max Mega, 3-hour Incense, Fast Catch commons, and evolve before the evening legacy-move cutoff (commonly 9:00 PM; check the in-game event details).</li>
+        <li><strong>Community Day Classic, Raid Days &amp; Hatch Days:</strong> Raid Days typically grant 5 extra free passes (spin-raid-repeat, holding 1 at a time) and ~1/10 shiny odds.</li>
+        <li><strong>Quarterly — Team GO Rocket Takeover:</strong> TM Frustration off <code>shadow&amp;3*,4*</code> and spend saved Super Rocket Radars if Giovanni’s Shadow Legendary is strong.</li>
+        <li><strong>New Season (Mar, Jun, Sep, Dec):</strong> Claim GO Battle League end-of-season Stardust with a Star Piece active, and check new seasonal spawn, egg, and trade bonuses.</li>
+      </ul>
+    </main>
+    <footer class="site-footer">
+      <a href="../index.html">← Home</a>
+      <span>Pokémon GO · Fan reference sheet</span>
+    </footer>
+  </div>
   <script src="../assets/nav.js"></script>
 </body>
 </html>

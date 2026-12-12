@@ -3,34 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Interests Hub</title>
+  <title>Interests</title>
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body data-root="." data-page="home">
-  <header class="site"><div class="wrap nav"></div></header>
-  <main class="wrap">
-    <p class="hero-kicker">Personal site</p>
-    <h1>A home for the things I keep coming back to.</h1>
-    <p class="lede">Pick an interest. Each button opens that topic’s pages inside this same site.</p>
-    <section class="grid cards" aria-label="Interests">
-      <a class="card build" href="grok-build/index.html">
-        <span class="tag">Workspace</span>
-        <h2>Grok Build</h2>
-        <p>Notes on building with Grok Build: agents, repos, and how work gets shipped.</p>
-      </a>
-      <a class="card bot" href="grok-bot/index.html">
-        <span class="tag">Agents</span>
-        <h2>Grok Bot</h2>
-        <p>A place for bot ideas, agent workflows, and experiments that should live next to the rest of the hub.</p>
-      </a>
-      <a class="card pogo" href="pokemon-go/index.html">
-        <span class="tag">Field guide</span>
-        <h2>Pokémon GO</h2>
-        <p>Hidden mechanics, throw tricks, and daily / weekly / monthly loops — researched and written as a cheat sheet.</p>
-      </a>
-    </section>
-  </main>
-  <footer class="site"><div class="wrap">Hosted on GitHub Pages. Navigation stays inside this site.</div></footer>
+  <div class="sheet">
+    <header class="site-header"></header>
+    <main>
+      <p class="eyebrow">Personal Hub</p>
+      <h1>Interests</h1>
+      <p class="lede">Quick links to my notes, experiments, and reference sheets.</p>
+
+      <section class="card-grid" aria-label="Interests">
+        <a class="card" href="grok-build/index.html">
+          <span class="card-tag">Workspace</span>
+          <h2>Grok Build</h2>
+          <p>Workflows, repos, and notes on shipping with agents.</p>
+        </a>
+        <a class="card" href="grok-bot/index.html">
+          <span class="card-tag">Automation</span>
+          <h2>Grok Bot</h2>
+          <p>Bot ideas, prompts, and repeatable tasks.</p>
+        </a>
+        <a class="card" href="pokemon-go/index.html">
+          <span class="card-tag">Guide</span>
+          <h2>Pokémon GO</h2>
+          <p>Hidden mechanics, throw tricks, and daily/weekly routines.</p>
+        </a>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <span>Static site · GitHub Pages</span>
+    </footer>
+  </div>
   <script src="assets/nav.js"></script>
 </body>
 </html>
