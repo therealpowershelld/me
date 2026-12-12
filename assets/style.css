@@ -236,6 +236,24 @@
     margin-bottom: 1.5rem;
   }
 
+  .split {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    gap: 0.8rem;
+    margin: 0.4rem 0 1.2rem;
+  }
+
+  .track {
+    background: #ffffff;
+    border: 1px solid var(--sheet-border);
+    border-radius: 6px;
+    padding: 0.85rem 1rem 0.2rem;
+
+    & h3 {
+      margin: 0 0 0.45rem;
+    }
+  }
+
   /* Interest navigation cards on homepage */
   .card-grid {
     display: grid;

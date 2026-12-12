@@ -39,10 +39,10 @@
   });
 
   // Daily checklist state resets automatically each local day
-  const checklist = document.querySelector(".checklist[data-daily]");
-  if (checklist) {
-    const today = new Date().toLocaleDateString("en-CA");
-    const key = `pogo-daily-${today}`;
+  const today = new Date().toLocaleDateString("en-CA");
+  document.querySelectorAll(".checklist[data-daily]").forEach((checklist) => {
+    const name = checklist.dataset.daily || "daily";
+    const key = `pogo-${name}-${today}`;
     let saved = {};
     try { saved = JSON.parse(localStorage.getItem(key) || "{}"); } catch {}
 
@@ -54,5 +54,5 @@
         try { localStorage.setItem(key, JSON.stringify(saved)); } catch {}
       });
     });
-  }
+  });
 })();
