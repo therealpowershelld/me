@@ -14,7 +14,7 @@
     ];
 
     header.innerHTML =
-      `<a class="brand" href="${url("index.html")}">Interests</a>` +
+      `<a class="brand" href="${url("index.html")}">TheRealPowerShelld/me</a>` +
       `<nav class="menu" aria-label="Main">` +
       links
         .map(

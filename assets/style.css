@@ -269,6 +269,17 @@
       font-size: 1.15rem;
     }
 
+    & .card-title {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    & .pokeball-icon {
+      flex-shrink: 0;
+      display: block;
+    }
+
     & p {
       margin: 0;
       font-size: 0.91rem;
